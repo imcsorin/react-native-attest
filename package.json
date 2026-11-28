@@ -1,6 +1,6 @@
 {
   "name": "@imcsorin/react-native-attest",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Device and app attestation for React Native: iOS App Attest + Android Key Attestation. No Google or Apple project required.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
