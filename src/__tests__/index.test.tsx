@@ -65,8 +65,6 @@ beforeEach(() => {
   jest.spyOn(console, 'warn').mockImplementation(warn);
   now = 1_700_000_000_000;
   jest.spyOn(Date, 'now').mockImplementation(() => now);
-  // No jitter, unless a test sets it.
-  jest.spyOn(Math, 'random').mockReturnValue(0);
   jest.resetModules();
   api = require('../index');
 });
@@ -230,6 +228,13 @@ describe('attestation', () => {
 
 describe('retry delay', () => {
   const unavailable = () => nativeError('SERVER_UNAVAILABLE');
+
+  // No jitter, unless a test sets it. Only here: with --coverage, reading an
+  // error's stack sorts source maps with a quicksort that picks its pivot with
+  // Math.random(), and a constant 0 makes it overflow the stack.
+  beforeEach(() => {
+    jest.spyOn(Math, 'random').mockReturnValue(0);
+  });
 
   /** Whether the library tries to attest now: asks for a challenge. */
   async function tries(): Promise<boolean> {
