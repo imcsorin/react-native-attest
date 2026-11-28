@@ -1,0 +1,9 @@
+// Signing settings for the example app.
+//
+// Don't edit this file. To run on an iPhone, copy Local.xcconfig.example to
+// Local.xcconfig (ignored by git) and set your own values there.
+
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = attest.example
+
+#include? "Local.xcconfig"

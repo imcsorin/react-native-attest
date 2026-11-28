@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Feature request
+    url: https://github.com/imcsorin/react-native-attest/discussions/new?category=ideas
+    about: Suggest an idea in Discussions.
+  - name: 💬 Question
+    url: https://github.com/imcsorin/react-native-attest/discussions/new?category=q-a
+    about: Ask for help in Discussions.
+  - name: 🔒 Security vulnerability
+    url: https://github.com/imcsorin/react-native-attest/security/advisories/new
+    about: Report privately, not in a public issue.

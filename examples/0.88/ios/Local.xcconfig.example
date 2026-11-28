@@ -1,0 +1,9 @@
+// Copy this file to Local.xcconfig and fill in both values.
+// Local.xcconfig is ignored by git, so your settings stay on your machine.
+
+// Your Apple Developer team ID (10 characters).
+// Find it in Xcode → Settings → Accounts, or at developer.apple.com/account under Membership.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Any ID nobody else has registered, for example com.yourname.attest.example
+PRODUCT_BUNDLE_IDENTIFIER = com.yourname.attest.example

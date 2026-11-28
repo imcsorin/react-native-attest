@@ -1,0 +1,40 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": [".nvmrc", ".yarnrc.yml"],
+  "globalEnv": ["NODE_ENV"],
+  "tasks": {
+    "build:android": {
+      "env": ["ANDROID_HOME"],
+      "inputs": [
+        "package.json",
+        "android",
+        "!android/build",
+        "src/**",
+        "examples/0.88/package.json",
+        "examples/0.88/android",
+        "!examples/0.88/android/.gradle",
+        "!examples/0.88/android/build",
+        "!examples/0.88/android/app/build"
+      ],
+      "outputs": []
+    },
+    "build:ios": {
+      "env": [
+        "RCT_REMOVE_LEGACY_ARCH",
+        "RCT_USE_RN_DEP",
+        "RCT_USE_PREBUILT_RNCORE"
+      ],
+      "inputs": [
+        "package.json",
+        "*.podspec",
+        "ios",
+        "src/**",
+        "examples/0.88/package.json",
+        "examples/0.88/ios",
+        "!examples/0.88/ios/build",
+        "!examples/0.88/ios/Pods"
+      ],
+      "outputs": []
+    }
+  }
+}

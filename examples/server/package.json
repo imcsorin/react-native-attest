@@ -1,0 +1,14 @@
+{
+  "name": "react-native-attest-example-server",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Example server that issues challenges and verifies react-native-attest tokens",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "engines": {
+    "node": ">= 22.18.0"
+  }
+}
